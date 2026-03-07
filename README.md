@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:0891b2&height=180&section=header&text=Bhawanjot%20Kaur&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Computing%20Science%20%7C%20Data%20Analytics%20%7C%20Network%20Automation&descAlignY=58&descSize=16&descColor=94d4e7" />
 
 <!-- Badges -->
-<a href="https://www.linkedin.com/in/bhawanjotkaur/">
+<a href="https://www.linkedin.com/in/bhawanjot-kaur/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:bhawanjotkaursohi@gmail.com">
